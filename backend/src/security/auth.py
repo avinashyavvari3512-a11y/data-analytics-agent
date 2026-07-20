@@ -13,7 +13,7 @@ from src.models.schemas import Role
 
 
 # Password hashing
-pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto", bcrypt__truncate_error=True)
 security_scheme = HTTPBearer(auto_error=False)
 
 
